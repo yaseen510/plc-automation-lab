@@ -1,0 +1,18 @@
+# CODESYS generated/local files
+*.opt
+*.precompilecache
+*.bootinfo
+*.bootinfo_guids
+*.compileinfo
+*.~u
+
+# CODESYS simulation/generated files
+*.simulation.*
+
+# Temporary files
+*.tmp
+*.bak
+
+# OS files
+Thumbs.db
+.DS_Store
